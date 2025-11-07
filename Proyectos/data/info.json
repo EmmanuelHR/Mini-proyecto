@@ -1,0 +1,18 @@
+{
+    "usuarios" :[{
+        "apellidos": "Hernandez Rguez" ,
+        "nombre": "Miguel" ,
+        "edad": "26"
+    }, 
+    {
+        "apellidos": "De la cruz Olan" ,
+        "nombre": "Raul" ,
+        "edad": "22"
+    },
+    {
+        "apellidos": "Mendez Ruiz" ,
+        "nombre": "Paola" ,
+        "edad": "27"
+    }
+]
+}
